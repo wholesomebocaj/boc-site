@@ -1,0 +1,70 @@
+/* boc: one stylesheet for every page. Light and dark follow the device. */
+:root {
+  --bg: #f6f3ee;
+  --card: #ffffff;
+  --text: #1c1c1f;
+  --text-2: #6e6b66;
+  --line: rgba(0, 0, 0, 0.08);
+  --accent: #e2553a;
+  --radius: 22px;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111113;
+    --card: #1c1c1f;
+    --text: #f2f0ec;
+    --text-2: #a19d97;
+    --line: rgba(255, 255, 255, 0.1);
+    --accent: #f06b4f;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 680px; margin: 0 auto; padding: 72px 24px 48px; }
+h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif; letter-spacing: -0.02em; line-height: 1.15; }
+h1 { font-size: 44px; margin: 0 0 8px; font-weight: 700; }
+h2 { font-size: 24px; margin: 48px 0 12px; font-weight: 650; }
+h3 { font-size: 18px; margin: 28px 0 6px; font-weight: 600; }
+p, li { color: var(--text); }
+.lede { font-size: 21px; color: var(--text-2); margin: 0 0 40px; }
+.muted { color: var(--text-2); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+
+.back { display: inline-block; margin-bottom: 32px; font-size: 15px; }
+
+/* App list on the home page */
+.apps { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.app {
+  display: flex; align-items: center; gap: 18px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; color: inherit;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s cubic-bezier(.2,.8,.2,1), box-shadow 0.25s;
+}
+a.app:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.09); }
+.app h2 { margin: 0; font-size: 20px; }
+.app p { margin: 2px 0 0; color: var(--text-2); font-size: 15px; }
+
+/* Rounded like a home screen icon */
+.icon { width: 64px; height: 64px; border-radius: 22.5%; flex: none; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); }
+.icon.big { width: 112px; height: 112px; margin-bottom: 24px; }
+
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 4px 24px; margin: 16px 0;
+}
+
+footer { max-width: 680px; margin: 0 auto; padding: 24px 24px 64px; color: var(--text-2); font-size: 14px; border-top: 1px solid var(--line); }
+footer a { color: var(--text-2); }
+@media (max-width: 520px) { main { padding-top: 48px; } h1 { font-size: 36px; } .lede { font-size: 19px; } }
