@@ -11,6 +11,8 @@ index.html              home: list of boc apps
 assets/                 style.css, favicon, app icons (256 px)
 vinyl/index.html        boc-vinyl: about + support   → /boc-site/vinyl/
 vinyl/privacy/          boc-vinyl privacy policy      → /boc-site/vinyl/privacy/
+widgets/                boc-widgets: about + support  → /boc-site/widgets/
+widgets/privacy/        boc-widgets privacy policy    → /boc-site/widgets/privacy/
 _template/              copy this for a new app (not linked from anywhere)
 ```
 
