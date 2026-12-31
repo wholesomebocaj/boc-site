@@ -1,6 +1,7 @@
 # boc-site
 
 Support and privacy pages for the **boc** apps, served by GitHub Pages:
+
 https://wholesomebocaj.github.io/boc-site/
 
 Plain HTML and one stylesheet (`assets/style.css`). No build step, no
